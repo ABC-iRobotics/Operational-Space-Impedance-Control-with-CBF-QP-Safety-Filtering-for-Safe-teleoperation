@@ -20,7 +20,7 @@ total), each step with internal checks and an exit gate. See `docs/`.
 ## People
 
 - **Ármin Károly**: supervisor, project lead
-- **Rohan Kumar Yadav**: student
+- **Rohan Kumar Yadav**: supervised student
 
 ## Status
 
