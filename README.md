@@ -20,7 +20,11 @@ total), each step with internal checks and an exit gate. See `docs/`.
 ## People
 
 - **Ármin Károly**: supervisor, project lead
-- **Rohan Kumar Yadav**: supervised student
+- **Rohan Kumar Yadav**: supervised student. Works on the human-motion input (plan phase 2): maps recorded human arm motion (Cornell bimanual handovers dataset, 24 people) to Franka Research 3 targets. Code and results are in [`mocap_mapping/`](mocap_mapping/README.md).
+  - Data loading, quality checks (337 of 360 recordings usable), filtering, swivel angle with singularity gating, clutch mapping and reference model.
+  - Handling of mocap glitches: hand-orientation flips, position spikes and dropouts (the target holds, then re-clutches when the arm returns).
+  - Kinematic feasibility check on the FR3 model with Pinocchio: 98.5% of 337 reaches stay within joint limits and speeds. The elbow lags the human by 0° at the median and 32° at the 95th percentile. Settings were tuned on the same data.
+  - Still open: CMU stretched/raised-arm stress cases, minimum-jerk reference, tests.
 
 ## Status
 
